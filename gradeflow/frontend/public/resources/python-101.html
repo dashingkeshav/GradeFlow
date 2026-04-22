@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python 101: Syntax & Data Types</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0d1117; color: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 2rem; }
+        h1, h2, h3 { color: #ebcb8b; }
+        pre { background: #161b22; padding: 1rem; border-radius: 8px; overflow-x: auto; font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace; border: 1px solid #30363d;}
+        code { color: #a3be8c; }
+    </style>
+</head>
+<body class="max-w-4xl mx-auto leading-relaxed">
+    <h1 class="text-4xl font-bold mb-6 pt-8 pb-4 border-b border-gray-700">Python 101: Syntax & Data Types</h1>
+    <p class="mb-4 text-gray-400">Guido's Academy • Foundational Series</p>
+    
+    <h2 class="text-2xl font-semibold mt-8 mb-4">Core Philosophy</h2>
+    <p class="mb-4">Python's design philosophy emphasizes code readability with the use of significant indentation. It is dynamically typed and garbage-collected.</p>
+    
+    <h2 class="text-2xl font-semibold mt-8 mb-4">Primitive Data Types</h2>
+    <p class="mb-4">Everything in Python is an object. Here are the core primitive data types:</p>
+    <ul class="list-disc pl-8 mb-6 space-y-2">
+        <li><code>int</code> - Integers (e.g., 42)</li>
+        <li><code>float</code> - Floating point numbers (e.g., 3.14159)</li>
+        <li><code>str</code> - Strings (e.g., "Hello, World!")</li>
+        <li><code>bool</code> - Booleans (True or False)</li>
+    </ul>
+
+    <h2 class="text-2xl font-semibold mt-8 mb-4">Basic Syntax & Iteration</h2>
+    <p class="mb-4">Python replaces standard block braces <code>{}</code> with whitespace indentation.</p>
+    <pre class="mb-6"><code>
+def calculate_fibonacci(n):
+    """Return a list containing the Fibonacci series up to n."""
+    result = []
+    a, b = 0, 1
+    while a < n:
+        result.append(a)
+        a, b = b, a + b
+    return result
+
+print(calculate_fibonacci(100))
+# Output: [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89]
+    </code></pre>
+
+    <h2 class="text-2xl font-semibold mt-8 mb-4">Dictionaries Setup (Hash Maps)</h2>
+    <p class="mb-4">Dictionaries are used to store data values in key:value pairs.</p>
+    <pre class="mb-6"><code>
+student_records = {
+    "name": "Jane Doe",
+    "course": "Computer Science",
+    "grade": "A+",
+    "active": True
+}
+
+# Accessing a dictionary
+print(f"Student {student_records['name']} has grade {student_records['grade']}")
+    </code></pre>
+
+    <div class="mt-12 pt-8 border-t border-gray-700 text-sm text-gray-500">
+        GradeFlow Nexus - Proprietary AI Generated Repository Content.
+    </div>
+</body>
+</html>

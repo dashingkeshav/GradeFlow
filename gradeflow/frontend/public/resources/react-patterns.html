@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced React Patterns</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0d1117; color: #c9d1d9; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; padding: 2rem; }
+        h1, h2, h3 { color: #58a6ff; }
+        pre { background: #161b22; padding: 1rem; border-radius: 8px; overflow-x: auto; font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace; border: 1px solid #30363d;}
+        code { color: #f0883e; }
+    </style>
+</head>
+<body class="max-w-4xl mx-auto leading-relaxed">
+    <h1 class="text-4xl font-bold mb-6 pt-8 pb-4 border-b border-gray-700">Advanced React Patterns</h1>
+    <p class="mb-4 text-gray-400">Published by GradeFlow AI Research</p>
+    
+    <h2 class="text-2xl font-semibold mt-8 mb-4">1. The Custom Hook Pattern</h2>
+    <p class="mb-4">Custom hooks allow you to extract component logic into reusable functions. A custom hook is a JavaScript function whose name starts with "use" and that may call other Hooks.</p>
+    
+    <pre class="mb-6"><code>
+import { useState, useEffect } from 'react';
+
+export function useWindowFetch(url) {
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    let active = true;
+    fetch(url).then(res => res.json()).then(result => {
+        if (active) {
+            setData(result);
+            setLoading(false);
+        }
+    });
+    return () => { active = false; };
+  }, [url]);
+
+  return { data, loading };
+}
+    </code></pre>
+
+    <h2 class="text-2xl font-semibold mt-8 mb-4">2. Context API with Closures (Provider Pattern)</h2>
+    <p class="mb-4">The Provider pattern in React uses the Context API to share state across the component tree without passing props down manually at every level.</p>
+    <pre class="mb-6"><code>
+const ThemeContext = React.createContext();
+
+export function ThemeProvider({ children }) {
+  const [theme, setTheme] = useState('dark');
+  
+  // State encapsulated
+  const toggleTheme = () => setTheme(t => t === 'dark' ? 'light' : 'dark');
+
+  return (
+    &lt;ThemeContext.Provider value={{ theme, toggleTheme }}&gt;
+      {children}
+    &lt;/ThemeContext.Provider&gt;
+  );
+}
+    </code></pre>
+
+    <h2 class="text-2xl font-semibold mt-8 mb-4">3. High Order Components (HOC)</h2>
+    <p class="mb-4">A higher-order component is a function that takes a component and returns a new component. It is highly utilized for cross-cutting concerns like logging or authentication.</p>
+    
+    <p class="mb-4">While hooks have replaced many HOCs, they are still prevalent when working with Class components or specific architectural structures.</p>
+
+    <div class="mt-12 pt-8 border-t border-gray-700 text-sm text-gray-500">
+        GradeFlow Nexus - Proprietary AI Generated Repository Content.
+    </div>
+</body>
+</html>

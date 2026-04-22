@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": 1,
+      "email": "teacher@gradeflow.local",
+      "password_hash": "scrypt:32768:8:1$lAWhLtxLPCWazhKX$5ff2da1528845a82c0dfdc626c502c48746abc9d5a9382e647ebe3fd5fdc8bf01ad52db292003c3553c7753105a2bf972bad63375c5bed22b1bdf173a4126544",
+      "role": "teacher",
+      "name": "Demo Teacher",
+      "school": "GradeFlow High",
+      "profile_photo_url": null,
+      "security_key": "YXAK36SIJJ11"
+    },
+    {
+      "id": 2,
+      "email": "keshavkokre30@gmail.com",
+      "password_hash": "scrypt:32768:8:1$fWHnucOdkfMkjMqr$3586521c4d25ef2159c9d38d5319abaaf94f2064bc9a2c00453d29e8e7ffc8615d449d222c5e5622390062cf13ab648b61ea7e28ab1dad8f5a87661a6d7c0b8d",
+      "role": "teacher",
+      "name": "Nirmala",
+      "school": "",
+      "profile_photo_url": null,
+      "security_key": "F05YIA7CQHDM"
+    },
+    {
+      "id": 3,
+      "email": "rahul11@gmail.com",
+      "password_hash": "scrypt:32768:8:1$7wqQaZzRbJTPHd3c$ae241274906023e732a16f25fd86c652860fac0f28105169511b439dba7490941c99acc6dbb8ae6384981538a4fd242c400d7225d0e757c708efd14f6dbcdf0b",
+      "role": "parent",
+      "name": "Rahul",
+      "school": "",
+      "profile_photo_url": null,
+      "security_key": "15E6TLEWYGBQ"
+    },
+    {
+      "id": 4,
+      "email": "harish12@gmail.com",
+      "password_hash": "scrypt:32768:8:1$Oh8XnMmdYOUqcQ7t$9118151699df3bbafae907ec2d4c7f56c8a8d99572afe7ed8f0f4b17d301114cb46d006972d0b6244820bf46c0fc7714ce16801380c022bddec8fb659e11fe90",
+      "role": "parent",
+      "name": "Harish",
+      "school": "",
+      "profile_photo_url": null,
+      "security_key": "1VO5M4EMGR2U"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "Grade 10",
+      "section": "A",
+      "teacher_id": 1
+    },
+    {
+      "id": 2,
+      "name": "Computer science",
+      "section": "",
+      "teacher_id": 2
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Aarav",
+      "class_id": 1,
+      "teacher_id": 1,
+      "created_at": "2024-01-10T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "name": "Maya",
+      "class_id": 1,
+      "teacher_id": 1,
+      "created_at": "2024-01-11T00:00:00Z"
+    },
+    {
+      "id": 3,
+      "name": "maruti",
+      "class_id": 2,
+      "teacher_id": 2,
+      "created_at": "2026-04-20T04:00:32.344123+00:00"
+    },
+    {
+      "id": 4,
+      "name": "Manikanta",
+      "class_id": 2,
+      "teacher_id": 2,
+      "created_at": "2026-04-20T04:01:40.059600+00:00"
+    },
+    {
+      "id": 5,
+      "name": "likitha",
+      "class_id": 1,
+      "teacher_id": 1,
+      "created_at": "2026-04-21T04:38:22.463253+00:00"
+    }
+  ],
+  "grade_records": [
+    {
+      "id": 1,
+      "student_id": 1,
+      "subject": "Math",
+      "marks": 85,
+      "total": 100,
+      "grade": "B",
+      "gpa": 3.0,
+      "status": "Pass",
+      "date": "2024-01-15",
+      "class_id": 1,
+      "teacher_id": 1
+    },
+    {
+      "id": 2,
+      "student_id": 1,
+      "subject": "Science",
+      "marks": 92,
+      "total": 100,
+      "grade": "A",
+      "gpa": 4.0,
+      "status": "Pass",
+      "date": "2024-01-16",
+      "class_id": 1,
+      "teacher_id": 1
+    },
+    {
+      "id": 3,
+      "student_id": 2,
+      "subject": "Math",
+      "marks": 55,
+      "total": 100,
+      "grade": "F",
+      "gpa": 0.0,
+      "status": "Fail",
+      "date": "2024-01-15",
+      "class_id": 1,
+      "teacher_id": 1
+    },
+    {
+      "id": 4,
+      "student_id": 3,
+      "subject": "python",
+      "marks": 85.0,
+      "total": 100.0,
+      "grade": "B",
+      "gpa": 3.0,
+      "status": "Pass",
+      "date": "2026-04-20",
+      "class_id": 2,
+      "teacher_id": 2
+    },
+    {
+      "id": 5,
+      "student_id": 4,
+      "subject": "Python",
+      "marks": 60.0,
+      "total": 100.0,
+      "grade": "D",
+      "gpa": 1.0,
+      "status": "Pass",
+      "date": "2026-04-20",
+      "class_id": 2,
+      "teacher_id": 2
+    },
+    {
+      "id": 6,
+      "student_id": 5,
+      "subject": "python",
+      "marks": 80.0,
+      "total": 100.0,
+      "grade": "B",
+      "gpa": 3.0,
+      "status": "Pass",
+      "date": "2026-04-21",
+      "class_id": 1,
+      "teacher_id": 1
+    }
+  ],
+  "settings": {
+    "grading_scale": [
+      {
+        "gpa": 4,
+        "letter": "A",
+        "min_percent": 90
+      },
+      {
+        "gpa": 3,
+        "letter": "B",
+        "min_percent": 80
+      },
+      {
+        "gpa": 2,
+        "letter": "C",
+        "min_percent": 70
+      },
+      {
+        "gpa": 1,
+        "letter": "D",
+        "min_percent": 60
+      },
+      {
+        "gpa": 0,
+        "letter": "F",
+        "min_percent": 0
+      }
+    ],
+    "pass_threshold_percent": 60.0,
+    "teacher_profile": {
+      "name": "Demo Teacher",
+      "school": "GradeFlow High",
+      "profile_photo_url": null
+    }
+  },
+  "parent_links": []
+}
